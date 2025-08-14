@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+<h3 class="mb-4 p-2 rounded" style="background-color: rgba(0,0,0,0.5); color: white; display:inline-block;">
+  Doctor Dashboard
+</h3>
+
+<div class="card shadow p-4" style="background-color: rgba(255,255,255,0.95); border-radius: 15px;">
+  <div class="d-flex gap-4 align-items-center">
+    {% if user.profile_picture %}
+      <img src="{{ user.profile_picture.url }}" alt="dp" class="border" style="width:150px;height:190px;object-fit:cover;">
+    {% else %}
+      <img src="{% static 'images/default-avatar.png' %}" alt="dp" class="border" style="width:150px;height:190px;object-fit:cover;">
+    {% endif %}
+    <div>
+
+      <p><b>Name:</b> Dr. {{ user.first_name }} {{ user.last_name }}</p>
+      <p><b>Username:</b> {{ user.username }}</p>
+      <p><b>Email:</b> {{ user.email }}</p>
+      <p><b>Phone:</b> {{ user.phone }}</p>
+      <p><b>Address:</b> {{ user.address_line1 }}, {{ user.city }}, {{ user.state }} - {{ user.pincode }}</p>
+      <p><b>Role:</b> {{ user.get_role_display }}</p>
+    </div>
+  </div>
+</div>
+{% endblock %}
