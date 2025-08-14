@@ -27,10 +27,13 @@ Upon login, users are redirected to their respective dashboards showing their pr
 ---
 
 ## Tech Stack
-- **Python** (Django Framework)
-- **SQLite3** (default database)
-- **Bootstrap 5** (for styling)
-- **Widget Tweaks** (for form customization)
+- **Python 3.10+** (Django 5 Framework)
+- **SQLite3** (default development database)
+- **HTML5**, **CSS3**, **JavaScript**
+- **Bootstrap 5** (responsive UI styling)
+- **Widget Tweaks** (Django form customization)
+- **Pillow** (image handling for profile pictures)
+- **Git & GitHub** (version control)
 
 ---
 
